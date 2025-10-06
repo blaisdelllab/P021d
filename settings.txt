@@ -1,0 +1,19 @@
+Bon Jovi, BRYG, 1, 0, 0.5, 0.5
+Bowie, BRYG, 1, 0, 0.5, 0.5
+Dio, BRYG, 1, 0, 0.5, 0.5
+Dylan, BRYG, 1, 0, 0.5, 0.5
+Evaristo, BRYG, 1, 0, 0.5, 0.5
+Hendrix, BRYG, 1, 0, 0.5, 0.5
+Iggy, BRYG, 1, 0, 0.5, 0.5
+Jagger, BRYG, 1, 0, 0.5, 0.5
+Joplin, BRYG, 1, 0, 0.5, 0.5
+Kurt, BRYG, 1, 0, 0.5, 0.5
+Meat Loaf, BRYG, 1, 0, 0.5, 0.5
+Morrison, BRYG, 1, 0, 0.5, 0.5
+Ozzy, BRYG, 1, 0, 0.5, 0.5
+Prince, BRYG, 1, 0, 0.5, 0.5
+Santana, BRYG, 1, 0, 0.5, 0.5
+Serj, BRYG, 1, 0, 0.5, 0.5
+Sting, BRYG, 1, 0, 0.5, 0.5
+Van Halen, BRYG, 1, 0, 0.5, 0.5
+Zappa, BRYG, 1, 0, 0.5, 0.5
